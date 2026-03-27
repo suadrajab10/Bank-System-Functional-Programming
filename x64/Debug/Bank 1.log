@@ -1,0 +1,8 @@
+﻿  Bank 1.cpp
+C:\Users\s\source\repos\Bank 1\Bank 1\Bank 1.cpp(71,26): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+C:\Users\s\source\repos\Bank 1\Bank 1\Bank 1.cpp(919,1): warning C4715: 'DeleteUserByUsername': not all control paths return a value
+C:\Users\s\source\repos\Bank 1\Bank 1\Bank 1.cpp(959,1): warning C4715: 'UpdateClientByAccountNumber': not all control paths return a value
+C:\Users\s\source\repos\Bank 1\Bank 1\Bank 1.cpp(1026,1): warning C4715: 'DepositBalanceToClientByAccountNumber': not all control paths return a value
+C:\Users\s\source\repos\Bank 1\Bank 1\Bank 1.cpp(877,1): warning C4715: 'DeleteClientByAccountNumber': not all control paths return a value
+C:\Users\s\source\repos\Bank 1\Bank 1\Bank 1.cpp(999,1): warning C4715: 'UpdateUserByUsername': not all control paths return a value
+  Bank 1.vcxproj -> C:\Users\s\source\repos\Bank 1\x64\Debug\Bank 1.exe
